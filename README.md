@@ -53,22 +53,6 @@ python plot_results.py             # 4. regenerate charts
 python make_diagrams.py            # 5. regenerate concept diagrams
 ```
 
-## Results on the test machine
-
-Intel Xeon @ 2.10 GHz (2 vCPU, 48 KB L1d and 2 MB L2 per core), Python 3.13,
-NumPy 2.5, Numba 0.68. Single-threaded. Times are best of 3–5 runs after warm-up.
-
-| Experiment | Baseline | Optimized | Speedup |
-|---|---|---|---|
-| AoS → SoA (10 M particles, both compiled) | 46.1 ms | 13.7 ms | **3.4×** |
-| Python objects → SoA + Numba | 686.6 ms | 13.7 ms | **50×** |
-| Column → row traversal (8192², 512 MB) | 973 ms | 48.8 ms | **19.9×** |
-| Scattered linked list → array (10 M) | 1,532 ms | 7.8 ms | **195×** |
-| Naive → 32×32 tiled transpose (4096²) | 333 ms | 102 ms | **3.3×** |
-
-Your numbers will differ by CPU, but the direction and rough size of each gap
-should hold on any modern x86 or ARM machine.
-
 ## Reference
 
 Azad, M. A. K., Iqbal, N., Hassan, F., & Roy, P. (2023). An empirical study of
