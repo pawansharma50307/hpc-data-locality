@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/hpc-data-locality
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 4 items
+
+tests/test_correctness.py::test_layout_versions_agree PASSED             [ 25%]
+tests/test_correctness.py::test_traversal_orders_agree PASSED            [ 50%]
+tests/test_correctness.py::test_linked_list_visits_every_node_once PASSED [ 75%]
+tests/test_correctness.py::test_tiled_transpose_matches_numpy PASSED     [100%]
+
+============================== 4 passed in 0.51s ===============================
